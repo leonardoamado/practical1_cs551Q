@@ -1,0 +1,31 @@
+# Practical 1 Code Starter
+
+This directory is the fail-safe starter project for Practical 1. If you failed to run the commands, this will help you with a starter code.
+
+It matches the state of the practical immediately before the student tasks begin:
+
+- Django project created
+- `temp_stories` app created
+- app registered in `INSTALLED_APPS`
+- project and app URLs wired
+- template file already provided
+- starter `story_page` view already provided
+
+## Run it
+
+If you already have a virtual environment with Django:
+
+```bash
+python manage.py runserver
+```
+
+If not:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install django
+python manage.py runserver
+```
+
+Then open `http://127.0.0.1:8000/`.
